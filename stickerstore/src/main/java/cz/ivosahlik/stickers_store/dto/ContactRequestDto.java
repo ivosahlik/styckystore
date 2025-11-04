@@ -1,11 +1,11 @@
 package cz.ivosahlik.stickers_store.dto;
 
-import jakarta.validation.constraints.*;
+import jakarta.validation.constraints.Email;
+import jakarta.validation.constraints.NotBlank;
+import jakarta.validation.constraints.Pattern;
+import jakarta.validation.constraints.Size;
 import lombok.Getter;
 import lombok.Setter;
-
-import java.math.BigDecimal;
-import java.time.Instant;
 
 @Getter
 @Setter
@@ -20,7 +20,7 @@ public class ContactRequestDto {
     private String email;
 
     @NotBlank(message = "Mobile Number cannot be empty")
-    @Pattern(regexp = "^\\d{10}$", message = "Mobile number must be 10 digits")
+    @Pattern(regexp = "^\\d{9}$", message = "Mobile number must be 9 digits")
     private String mobileNumber;
 
     @NotBlank(message = "Message cannot be empty")

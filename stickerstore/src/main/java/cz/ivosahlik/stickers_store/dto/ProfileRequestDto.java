@@ -19,7 +19,7 @@ public class ProfileRequestDto {
     private String email;
 
     @NotBlank(message = "Mobile Number cannot be empty")
-    @Pattern(regexp = "^\\d{10}$", message = "Mobile number must be 10 digits")
+    @Pattern(regexp = "^\\d{9}$", message = "Mobile number must be 9 digits")
     private String mobileNumber;
 
     @NotBlank(message = "Street is required")
